@@ -1,7 +1,7 @@
 <pre>
  <strong>
-Advertisement: visit my new project https://github.com/thecodemonkey86/cres_lang, a new programming language. Goals:
-combine
+Advertisement: visit my new project <a href="https://github.com/thecodemonkey86/cres_lang">https://github.com/thecodemonkey86/cres_lang</a>, a new programming language. 
+Goals: combine
 - Memory safetiy and ownership concepts from Rust
 - Syntax simliar languages from C familiy (C,C++,Java,C#)
 - Run immediately on debug mode, no wait for compilation
