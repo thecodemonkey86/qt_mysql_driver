@@ -1,3 +1,14 @@
+<pre>
+ <strong>
+Advertisement: visit my new project https://github.com/thecodemonkey86/cres_lang, a new programming language. Goals:
+combine
+- Memory safetiy and ownership concepts from Rust
+- Syntax simliar languages from C familiy (C,C++,Java,C#)
+- Run immediately on debug mode, no wait for compilation
+- Compile to native exectuables by transpiling to C on release mode
+  </strong>
+</pre>
+
 Typical symptom when trying to connect to MySQL / MariaDB using Qt but without the necessary plugin is the runtime error 
 
 
